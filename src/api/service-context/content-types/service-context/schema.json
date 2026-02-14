@@ -1,0 +1,27 @@
+{
+  "kind": "collectionType",
+  "collectionName": "service_contexts",
+  "info": {
+    "singularName": "service-context",
+    "pluralName": "service-contexts",
+    "displayName": "service context"
+  },
+  "options": {
+    "draftAndPublish": true
+  },
+  "pluginOptions": {},
+  "attributes": {
+    "name": {
+      "type": "string"
+    },
+    "description": {
+      "type": "blocks"
+    },
+    "services": {
+      "type": "relation",
+      "relation": "oneToMany",
+      "target": "api::service.service",
+      "mappedBy": "service_context"
+    }
+  }
+}

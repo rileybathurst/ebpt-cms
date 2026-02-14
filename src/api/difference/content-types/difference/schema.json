@@ -1,0 +1,18 @@
+{
+  "kind": "collectionType",
+  "collectionName": "differences",
+  "info": {
+    "singularName": "difference",
+    "pluralName": "differences",
+    "displayName": "difference"
+  },
+  "options": {
+    "draftAndPublish": true
+  },
+  "pluginOptions": {},
+  "attributes": {
+    "description": {
+      "type": "blocks"
+    }
+  }
+}

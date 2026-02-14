@@ -1,0 +1,73 @@
+{
+  "kind": "singleType",
+  "collectionName": "metas",
+  "info": {
+    "singularName": "meta",
+    "pluralName": "metas",
+    "displayName": "meta"
+  },
+  "options": {
+    "draftAndPublish": true
+  },
+  "pluginOptions": {},
+  "attributes": {
+    "name": {
+      "type": "string"
+    },
+    "streetAddress": {
+      "type": "string"
+    },
+    "addressLocality": {
+      "type": "string"
+    },
+    "addressRegion": {
+      "type": "string"
+    },
+    "postalCode": {
+      "type": "string"
+    },
+    "phone": {
+      "type": "integer"
+    },
+    "fax": {
+      "type": "integer"
+    },
+    "email": {
+      "type": "string"
+    },
+    "weekdayOpening": {
+      "type": "time"
+    },
+    "weekdayClosing": {
+      "type": "time"
+    },
+    "yelp": {
+      "type": "string"
+    },
+    "facebook": {
+      "type": "string"
+    },
+    "instagram": {
+      "type": "string"
+    },
+    "Nextdoor": {
+      "type": "string"
+    },
+    "about": {
+      "type": "blocks"
+    },
+    "awards": {
+      "type": "media",
+      "multiple": true,
+      "allowedTypes": [
+        "images",
+        "files",
+        "videos",
+        "audios"
+      ]
+    },
+    "slogan": {
+      "type": "string"
+    }
+  }
+}
